@@ -40,7 +40,7 @@
 
   var TAGLINE = [
     { text: 'One Way Ticket',      color: '#ffb349' },
-    { text: 'to the Midnight Set', color: '#ffeed4' }
+    { text: 'to the Midnight Set (ft. Leo)', color: '#ffeed4' }
   ];
   var TAG_OUTLINE = '#1c0844';
   var TAG_FAMILY  = '"Baloo 2", "Helvetica Neue", Helvetica, Arial, sans-serif';
