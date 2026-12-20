@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Thank you, Roadies</title>
+<meta name="description" content="Pesta 8-bit buat para Roadies. One Way Ticket to the Midnight Set.">
+<link rel="icon" href="assets/layer/BlastRem.png">
+<link rel="preload" href="assets/fonts/Baloo2-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/PressStart2P-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="stage">
+
+    <canvas id="scene" width="1920" height="1080" aria-label="Pesta 8-bit Roadies"></canvas>
+
+    <button id="music-btn" class="music-btn" type="button"
+            aria-label="Play / pause music" title="Music">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <svg class="ico ico-on"  viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="currentColor" d="M3 6h2V5h1V4h1V3h1v10H7v-1H6v-1H5v-1H3V6z"/>
+        <path fill="currentColor" d="M10 5h1v1h1v4h-1v1h-1V5z"/>
+        <path fill="currentColor" d="M12 3h1v1h1v8h-1v1h-1v-2h1V5h-1V3z"/>
+      </svg>
+      <svg class="ico ico-off" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="currentColor" d="M3 6h2V5h1V4h1V3h1v10H7v-1H6v-1H5v-1H3V6z"/>
+        <path fill="currentColor" d="M10 6h1v1h1V6h1v1h-1v1h1v1h-1V8h-1v1h-1V8h1V7h-1V6z"/>
+      </svg>
+    </button>
+
+    <div id="tap-hint" class="tap-hint" hidden>Tap anywhere to start the music ♪</div>
+
+    <audio id="bgm" src="assets/audio/Black Eyed Peas - Don't Stop The Party.mp3"
+           preload="auto" loop autoplay playsinline></audio>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/scene.js"></script>
+</body>
+</html>

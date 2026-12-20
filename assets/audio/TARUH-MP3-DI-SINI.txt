@@ -1,0 +1,6 @@
+Taruh file lagunya di folder ini dengan nama persis:
+
+    Black Eyed Peas - Don't Stop The Party.mp3
+
+Kalau namanya beda, ubah atribut src pada tag <audio> di index.html.
+File .txt ini boleh dihapus.
